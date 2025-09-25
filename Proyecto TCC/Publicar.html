@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabajo-YA Publicar</title>
+    <link rel="stylesheet" href="Publicar.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header class="cabeza">
+        <div class="logo">
+
+        <img src="img/favicon.png" alt="logo" width="60px" height="60px">
+         <a href="index.html"><h1>Trabajo-YA</h1></a>
+
+        </div>
+      
+        <nav class="menu">
+           
+            <ul>
+                <li><a href="#">Buscar</a></li>
+                <li><a href="Publicar.html">Publicar</a></li>
+                <li><a href="#">Notificaciones</a></li>
+                <li><a href="#">Cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="Contenedor">
+
+        <form class="formulario" action = "Publicar.php" method="post">
+
+       <h2>Creacion de Oferta laboral</h2> 
+
+      
+
+        <div class="General"> 
+             <div class="Referencia">
+        <input type="file" id="fileInput" accept="image/*">
+        <br>
+        <img id="preview" width="200px">
+            </div>
+             
+
+
+       <div class="infoGeneral">
+        <h4>Informacion general</h4>
+
+        <div>
+             <label for="titulo">Titulo:</label>
+        <input type="text" name="titulo" id="titulo">
+        </div>
+       
+        <div>
+              <label for="descripcion">Descripcion:</label>
+              <textarea name="descripcion" id="descripcion"></textarea>
+      
+        </div>
+      
+
+        <div>
+              <label for="Categoria">Categoria:</label>
+        <select name="Categoria" id="Categoria">
+            <option value="Servicios">Servicios Domesticos y personales</option>
+            <option value="Reparaciones">Resparaciones y mantenimiento</option>
+            <option value="Mensajeria">Mensajeria y entrega</option>
+            <option value="Pintura">Pintura y acabados basicos</option>
+            <option value="Fabricacion">Fabricacion y venta de artesanias</option>
+            <option value="Otros">Otros</option>
+             </select>
+
+        </div>
+      
+       </div>
+           
+
+        </div>
+
+        <div class="especificaciones">
+            <h4>Especificaciones</h4>
+
+            <div>
+                <label for="Requisitos">Requisitos:</label>
+            <input type="text" name="Requisitos" id="Requisitos">
+
+            </div>
+            <div>
+                 <label for="Salario">Salario:</label>
+            <input type="number" name="Salario" id="" min="0" step="0.01" >
+
+            </div>
+            
+           <div>
+             <label for="Ubicacion">Ubicacion:</label>
+            <input type="text" name="Ubicacion" id="Ubicacion">
+
+           </div>
+           
+           <div>
+            <label for="Detalles">Detalles:</label>
+            <textarea name="Detalles" id="Detalles"></textarea>
+           </div>
+            
+         
+           
+
+        </div>
+        <div>
+        <button onclick="enviarDatos()">Crear Oferta</button>
+        </div>
+        
+
+
+
+        </form>
+          </section>
+
+   
+
+
+    <script src="Publicar.js"></script>
+     <footer>
+  <p>© 22-09-2025. Todos los derechos reservados. Trabajo-YA.  </p>
+   </footer>
+    
+</body>
+</html>

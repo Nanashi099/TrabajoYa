@@ -1,0 +1,188 @@
+body {
+  background-image: url(img/fondo.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+.cabeza {
+  text-align: center;
+  display: flex;
+  background-color: rgb(25, 49, 100);
+  align-content: center;
+  justify-content: space-between;
+  padding-left: 20px;
+  color: #eea303;
+  box-shadow: 0 4px 10px rgba(22, 16, 16, 0.3);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu ul {
+  margin: 20px;
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+a {
+  color: #f5a91d;
+  text-decoration: none;
+}
+
+.menu ul li {
+  transition: transform 0.3s;
+}
+
+.menu ul li:hover {
+  transform: scale(1.1);
+}
+
+.menu ul li a:hover {
+  color: #fff;
+}
+
+footer {
+  margin: 20px;
+  text-align: center;
+  color: white;
+}
+
+.Contenedor {
+  margin-top: 50px;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    text-align: center;
+  }
+}
+
+form {
+  background-color: rgb(255, 255, 255);
+  opacity: 0.9;
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 10px rgba(22, 16, 16, 1);
+}
+
+input {
+  width: 100%;
+
+  border-radius: 5px;
+  border: 1px solid #5a5454;
+  height: 20px;
+  padding: 0px;
+}
+#Detalles {
+  height: 60px;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#descripcion {
+  height: 60px;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Referencia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #eeebe6;
+  border-radius: 25px;
+}
+
+.infoGeneral {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.especificaciones {
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  background-color: #e97e23;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  width: 100px;
+  height: 50px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+form button:hover {
+  transform: scale(1.05);
+  background-color: #f5a91d;
+}
+
+@media (max-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .cabeza {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-left: 0px;
+
+    ul {
+      margin: 10px auto;
+      padding: 10px;
+      flex-direction: row;
+    }
+  }
+
+  .Contenedor {
+    width: 90%;
+
+    h2 {
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .Referencia {
+      height: 5px;
+      margin-top: 5px;
+    }
+  }
+
+  form {
+    width: 90%;
+  }
+}
